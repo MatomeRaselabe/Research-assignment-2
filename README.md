@@ -1,0 +1,1 @@
+research assignment defining Business Analytics terminologies
